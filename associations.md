@@ -1,1 +1,2 @@
-Welcome to the iconGenerator wiki!
+| Name | Pattern | Examples | Icon |
+| :---: | :---: | :---: | :---: |
