@@ -216,7 +216,7 @@
 |  [Common Workflow Language](#common-workflow-language) |  `.*\.cwl$ ` |  &ast;.cwl |  ![Common Workflow Language](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/cwl.svg?sanitize=true) |
 |  [Cython](#cython) |  `^.*\.(pyx\|px[di])$ ` |  &ast;.pyx<br>&ast;.pxd<br>&ast;.pxi |  ![Cython](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/cython.svg?sanitize=true) |
 |  [Cypress](#cypress) |  `^cypress\.json$ ` |  cypress.json |  ![Cypress](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/cypress.svg?sanitize=true) |
-|  [C++](#c++) |  `.*\.(cpp\|c++\|cc\|ii\|mii\|cxx\|ipp\|hpp)$ ` |  &ast;.cpp<br>&ast;.c++<br>&ast;.cc<br>&ast;.ii<br>&ast;.mii<br>&ast;.cxx<br>&ast;.ipp<br>&ast;.hpp |  ![C++](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/cpp.svg?sanitize=true) |
+|  [C++](#c++) |  `.*\.(cpp\|c\+\+\|cc\|ii\|mii\|cxx\|ipp\|hpp)$ ` |  &ast;.cpp<br>&ast;.c++<br>&ast;.cc<br>&ast;.ii<br>&ast;.mii<br>&ast;.cxx<br>&ast;.ipp<br>&ast;.hpp |  ![C++](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/cpp.svg?sanitize=true) |
 |  [C#](#c#) |  `.*\.csx?$ ` |  &ast;.csx<br>&ast;.cs |  ![C#](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/csharp.svg?sanitize=true) |
 |  [Dart](#dart) |  `.*\.dart$ ` |  &ast;.dart |  ![Dart](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/dart.svg?sanitize=true) |
 |  [DB](#db) |  `.*\.(db\|ddl)$ ` |  &ast;.db<br>&ast;.ddl |  ![DB](https://raw.githubusercontent.com/mallowigi/iconGenerator/master/assets//icons/files/db.svg?sanitize=true) |
