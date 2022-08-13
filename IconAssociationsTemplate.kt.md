@@ -1,3 +1,5 @@
+@file:Suppress("KDocMissingDocumentation", "unused")
+
 package icons
 
 import com.intellij.icons.AllIcons
