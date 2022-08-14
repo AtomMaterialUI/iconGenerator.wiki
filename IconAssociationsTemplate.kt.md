@@ -22,4 +22,8 @@ import java.net.URL
 import java.util.logging.Logger
 import javax.swing.Icon
 
-// Placeholder
+object IconAssociations {
+  fun loadIcon(name: String): Icon = IconLoader.findIcon(path, IconAssociations.javaClass)!!
+
+  // Placeholder
+}
